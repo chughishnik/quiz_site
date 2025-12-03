@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>Результат</title></head>
+        <link rel="stylesheet" href="{{url_for('static', filename = 'style.css')}}">
+    <body>
+        <h1>Ваши результаты:</h1>
+        <h2>{{right}} правильных ответов из {{total}}</h2>
+        <a href="{{url_for('index')}}" class = "button">В начало</a>
+    </body>
+
+</html>
